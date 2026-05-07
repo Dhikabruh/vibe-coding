@@ -62,7 +62,7 @@ export default function TransactionList({
                       }`}
                     >
                       {item.type === "income" ? "+" : "-"}
-                      Rp {formatRupiah(item.amount)}
+                      {formatRupiah(item.amount)}
                     </p>
                   </div>
 
