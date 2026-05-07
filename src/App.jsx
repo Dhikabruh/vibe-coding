@@ -58,6 +58,7 @@ export default function App() {
       name,
       amount: Number(amount),
       type,
+      date: new Date(),
     };
 
     setTransactions([

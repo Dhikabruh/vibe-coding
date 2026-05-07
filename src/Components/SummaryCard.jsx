@@ -4,6 +4,7 @@ export default function SummaryCard({
   title,
   amount,
   type,
+  date
 }) {
   return (
     <div
@@ -29,3 +30,6 @@ export default function SummaryCard({
     </div>
   );
 }
+
+
+// date: new Date(),
