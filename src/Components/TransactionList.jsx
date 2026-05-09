@@ -1,5 +1,6 @@
 import { formatRupiah } from "../utils/formatRupiah";
 import EmptyState from "./EmptyState";
+import { Link } from "react-router-dom";
 
 export default function TransactionList({
   transactions,
@@ -38,6 +39,12 @@ export default function TransactionList({
             <h2 className="text-white font-bold text-lg mb-3">
               {month}
             </h2>
+<Link
+  to={`/month/${month}`}
+  className="bg-indigo-500 text-white px-4 py-2 rounded-xl inline-block mb-4"
+>
+  Open
+</Link>
 
             <div className="space-y-3">
               {items.map((item) => (
